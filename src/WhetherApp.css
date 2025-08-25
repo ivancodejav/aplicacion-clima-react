@@ -1,0 +1,48 @@
+.container {
+  text-align: center;
+  max-width: 70%;
+  margin: 20px auto; /* auto en los costados centra */
+  padding: 20px;
+}
+
+h1{
+
+font-size: 20px;
+margin-bottom: 20px;
+
+
+}
+
+
+ form{
+
+display: flex;
+margin-bottom: 20px;
+
+ }
+
+ input[type=text]{
+flex: 1;
+padding: 10px;
+border:  1px solid rgb(145, 27, 27);
+border-radius: 4px;
+
+
+}
+
+button{
+padding: 10px 20px;
+background-color: rgb(8, 230, 156);
+color: rgb(255, 255, 255);
+border: none;
+border: 4px;
+cursor: pointer;
+transition: 1s all;
+}
+
+button:hover{
+
+background-color: rgb(6, 136, 93);
+
+}
+ 
